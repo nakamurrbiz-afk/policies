@@ -10,3 +10,5 @@ p, li { margin: .5em 0; }
 a { color: var(--accent); }
 nav { display: flex; gap: 18px; margin: 18px 0 8px; font-size: .9rem; }
 footer { margin-top: 3em; color: var(--muted); font-size: .85rem; }
+dl.worries dt { font-weight: 500; margin-top: 1em; }
+dl.worries dd { margin: .3em 0 0; }
