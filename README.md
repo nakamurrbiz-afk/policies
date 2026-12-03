@@ -41,3 +41,5 @@ node scripts/sync-policies.mjs ../policies   # site/ をこのリポジトリの
 ```
 
 本文の唯一の出典は ayumi の `site/` です。
+
+絵はがきのページ(`ayumi/card/`。共有のリンクの先)は、ayumi リポジトリの `scripts/card-pages.mjs` で作ります。手で直さないでください(作り直し方は ayumi の `docs/postcard.md` 16章)。
