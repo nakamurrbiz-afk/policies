@@ -1,0 +1,11 @@
+/* 絵はがきのページ(scripts/card-pages.mjs が作る。../style.css の上に重ねる) */
+.card-page { max-width: 30em; }
+.card-page .brand { margin: 0 0 10px; font-size: .9rem; letter-spacing: .12em; }
+.card-page .brand a { color: var(--muted); text-decoration: none; }
+.card-page h1 { font-family: inherit; font-weight: 500; font-size: 1.3rem; letter-spacing: .04em; line-height: 1.5; margin: 0 0 18px; }
+.card-page .card { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; box-shadow: 0 8px 22px rgba(0, 0, 0, .22); }
+.card-page .desc { color: var(--muted); text-align: center; font-size: .92rem; margin: 14px 0 22px; }
+.card-page .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 1.4em 0; }
+.card-page .btn { display: inline-block; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; padding: 10px 18px; border-radius: 6px; }
+.card-page .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.card-page .note { color: var(--muted); font-size: .86rem; }
