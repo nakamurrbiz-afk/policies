@@ -9,6 +9,7 @@ App Store / Google Play に提出するプライバシーポリシーの公開�
 | ParkWash | https://nakamurrbiz-afk.github.io/policies/parkwash/ （プライバシー `privacy/`・サポート `support/`・利用規約 `terms/`） |
 | ちいさな歩み | https://nakamurrbiz-afk.github.io/policies/ayumi/ （サポート `index.html`・プライバシー `privacy.html`） |
 | うちの社長 / Our CEO | https://nakamurrbiz-afk.github.io/policies/uchi-shacho/ （プライバシー `privacy/`・サポート `support/`・英語は各 `en/`） |
+| あいことば / Aikotoba | https://nakamurrbiz-afk.github.io/policies/aikotoba/ （プライバシー `privacy/`・サポート `support/`・英語は各 `en/`） |
 
 ## 更新のしかた
 
@@ -25,6 +26,8 @@ node scripts/gen-privacy-doc.js     # lib/privacy-text.ts から site/pacelock/i
 本文の唯一の出典は `lib/privacy-text.ts` で、アプリ内の表示もそこから描かれます。
 
 うちの社長の場合: 本文の唯一の出典は uchi-shacho の `legal/site/uchi-shacho/`。そのフォルダごとこのリポジトリのルートに写して push します（手順は uchi-shacho の `legal/README.md`）。
+
+あいことばの場合: 本文の唯一の出典は aikotoba の `legal/site/aikotoba/`。そのフォルダごとこのリポジトリのルートに写して push します（手順は aikotoba の `legal/README.md`）。
 
 ParkWash の場合:
 
